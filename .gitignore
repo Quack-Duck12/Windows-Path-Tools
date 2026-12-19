@@ -1,0 +1,127 @@
+
+# ========================
+# Build outputs
+# ========================
+bin/
+obj/
+build/
+dist/
+out/
+
+# Compiled binaries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+*.out
+*.app
+
+# Debug symbols and profiling
+*.pdb
+*.ilk
+*.dSYM/
+*.gcda
+*.gcno
+*.profraw
+*.profdata
+core
+core.*
+
+# ========================
+# C / C++ temporary files
+# ========================
+*.gch
+*.pch
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# ========================
+# IDEs and editors
+# ========================
+
+# Visual Studio Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# Visual Studio
+.vs/
+*.sln.docstates
+ipch/
+
+# CLion / JetBrains
+.idea/
+cmake-build-*/
+
+# Eclipse
+.metadata/
+.settings/
+.project
+.cproject
+
+# Vim
+*.swp
+*.swo
+
+# ========================
+# CMake
+# ========================
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile.cmake
+Testing/
+
+# ========================
+# Package managers
+# ========================
+vcpkg_installed/
+conan/
+conanbuildinfo.*
+conan.lock.user
+
+# ========================
+# Operating systems
+# ========================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ========================
+# Logs and temporary files
+# ========================
+*.log
+logs/
+temp/
+tmp/
+
+# ========================
+# Environment and secrets
+# ========================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# ========================
+# Git
+# ========================
+*.orig
+*.rej

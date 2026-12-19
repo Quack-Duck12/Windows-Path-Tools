@@ -1,0 +1,274 @@
+
+# ==================================================
+# Default behavior
+# ==================================================
+* text=auto
+
+# ==================================================
+# Source code
+# ==================================================
+*.c       text diff=cpp
+*.h       text diff=cpp
+*.cc      text diff=cpp
+*.hh      text diff=cpp
+*.cpp     text diff=cpp
+*.hpp     text diff=cpp
+*.cxx     text diff=cpp
+*.hxx     text diff=cpp
+
+*.py      text diff=python
+*.pyi     text diff=python
+*.js      text
+*.jsx     text
+*.ts      text
+*.tsx     text
+*.java    text
+*.cs      text
+*.go      text
+*.rs      text
+*.rb      text
+*.php     text
+*.swift   text
+*.kt      text
+*.lua     text
+*.r       text
+*.R       text
+*.sql     text
+*.sh      text
+
+# ==================================================
+# Configuration and build files
+# ==================================================
+Makefile          text eol=lf
+makefile          text eol=lf
+GNUmakefile       text eol=lf
+*.mk              text eol=lf
+CMakeLists.txt    text eol=lf
+*.cmake           text eol=lf
+meson.build       text eol=lf
+meson_options.txt text eol=lf
+
+*.json            text
+*.jsonc           text
+*.json5           text
+*.yaml            text
+*.yml             text
+*.toml            text
+*.ini             text
+*.cfg             text
+*.conf            text
+*.properties      text
+*.xml             text
+*.plist           text
+*.env.example     text
+
+.editorconfig     text
+.gitignore        text eol=lf
+.gitattributes    text eol=lf
+.gitmodules       text eol=lf
+
+# ==================================================
+# Web
+# ==================================================
+*.html            text
+*.htm             text
+*.css             text
+*.scss            text
+*.sass            text
+*.less            text
+*.svg             text
+*.vue             text
+*.svelte          text
+*.wasm            binary
+
+# ==================================================
+# Documentation
+# ==================================================
+*.md              text diff=markdown
+*.mdx             text
+*.rst             text
+*.adoc            text
+*.txt             text
+*.tex             text
+*.bib             text
+*.rtf             text
+LICENSE           text
+LICENSE.*         text
+NOTICE            text
+
+# ==================================================
+# Data and tabular files
+# ==================================================
+*.csv             text
+*.tsv             text
+*.psv             text
+*.jsonl           text
+*.ndjson          text
+*.geojson         text
+*.sql             text
+*.graphql         text
+*.proto           text
+*.ipynb           text
+*.rds             binary
+*.parquet         binary
+*.feather         binary
+*.arrow           binary
+*.avro            binary
+*.orc             binary
+*.db              binary
+*.sqlite          binary
+*.sqlite3         binary
+
+# ==================================================
+# Documents and office files
+# ==================================================
+*.pdf             binary
+
+*.doc             binary
+*.docx            binary
+*.docm            binary
+*.dot             binary
+*.dotx            binary
+
+*.xls             binary
+*.xlsx            binary
+*.xlsm            binary
+*.xlsb            binary
+*.ods             binary
+
+*.ppt             binary
+*.pptx            binary
+*.pptm            binary
+*.odp             binary
+
+*.odt             binary
+*.pages           binary
+*.numbers         binary
+*.key             binary
+
+# ==================================================
+# Images and design files
+# ==================================================
+*.png             binary
+*.jpg             binary
+*.jpeg            binary
+*.gif             binary
+*.webp            binary
+*.bmp             binary
+*.ico             binary
+*.tif             binary
+*.tiff            binary
+*.heic            binary
+*.avif            binary
+
+*.psd             binary
+*.ai              binary
+*.xcf             binary
+*.sketch          binary
+*.fig             binary
+
+# ==================================================
+# Audio and video
+# ==================================================
+*.mp3             binary
+*.wav             binary
+*.ogg             binary
+*.oga             binary
+*.flac            binary
+*.aac             binary
+*.m4a             binary
+*.wma             binary
+*.opus            binary
+
+*.mp4             binary
+*.m4v             binary
+*.mkv             binary
+*.avi             binary
+*.mov             binary
+*.wmv             binary
+*.webm            binary
+*.flv             binary
+*.mpeg            binary
+*.mpg             binary
+*.ts              binary
+
+# ==================================================
+# Archives
+# ==================================================
+*.zip             binary
+*.7z              binary
+*.rar             binary
+*.tar             binary
+*.gz              binary
+*.bz2             binary
+*.xz              binary
+*.zst             binary
+*.lz4             binary
+*.br              binary
+
+# ==================================================
+# Executables and compiled artifacts
+# ==================================================
+*.exe             binary
+*.dll             binary
+*.so              binary
+*.dylib           binary
+*.a               binary
+*.lib             binary
+*.o               binary
+*.obj             binary
+*.pdb             binary
+*.ilk             binary
+*.class           binary
+*.jar             binary
+*.war             binary
+*.wasm            binary
+
+# ==================================================
+# Fonts
+# ==================================================
+*.ttf             binary
+*.otf             binary
+*.woff            binary
+*.woff2           binary
+
+# ==================================================
+# 3D models and CAD
+# ==================================================
+*.stl             binary
+*.fbx             binary
+*.blend           binary
+*.glb             binary
+*.3ds              binary
+*.step             binary
+*.stp              binary
+*.iges             binary
+*.igs              binary
+*.dwg              binary
+
+*.gltf             text
+*.dae              text
+*.dxf              text
+
+# ==================================================
+# Shell-specific line endings
+# ==================================================
+*.bat             text eol=crlf
+*.cmd             text eol=crlf
+*.ps1             text eol=crlf
+
+# ==================================================
+# Explicit LF normalization
+# ==================================================
+*.c       text eol=lf
+*.h       text eol=lf
+*.cpp     text eol=lf
+*.hpp     text eol=lf
+*.sh      text eol=lf
+*.py      text eol=lf
+*.md      text eol=lf
+*.json    text eol=lf
+*.yaml    text eol=lf
+*.yml     text eol=lf
+*.csv     text eol=lf
+*.tsv     text eol=lf
